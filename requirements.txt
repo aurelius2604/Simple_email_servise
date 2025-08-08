@@ -1,0 +1,3 @@
+aiosmtpd>=1.4.6
+aiofiles>=23.2.1
+aiosmtplib>=3.0.1
